@@ -4,6 +4,23 @@ An additive and PCM synthesizer plugin compatible with Kawai K5000 patches, by A
 
 Status: public beta. Linux only for now. Tested in REAPER.
 
+## Warning: early beta
+
+This software is provided as is, without warranty of any kind. You use it at your own risk, and the author is not liable for any damage or data loss that results from using it.
+
+Controlling a real K5000 has not been tested on real hardware yet. If you use Klangfärg to edit your synth, back up all of its banks first.
+
+## What it sends to your MIDI gear
+
+- As a synth (the normal mode), Klangfärg sends no MIDI at all.
+- It only sends MIDI in CONTROLLER MODE, and only to the MIDI output you route it to in your host. Turning CONTROLLER MODE on asks for confirmation first.
+- Edits are sent as Kawai K5000 SysEx parameter changes. They change only the patch being edited on the K5000; nothing is stored in its memory.
+- SEND PATCH replaces the patch being edited on the K5000 with the one on the panel. It asks for confirmation first.
+- Sending and receiving whole banks is not active yet in this beta. When it is, sending a bank will replace that bank in the K5000's memory, and it will ask for confirmation and offer to receive a backup first.
+- Every SysEx message carries Kawai's maker ID and the K5000's model ID. Synths from other makers, and other Kawai models, ignore them.
+- Besides SysEx it sends only ordinary MIDI: notes, wheels, MIDI thru from your host, and bank select plus program change when you pick a patch. On any other synth those can only play notes or switch patches; they cannot change its memory.
+- It never sends firmware or operating system data.
+
 ## What it is
 
 Klangfärg plays K5000-style sounds: up to six sources per patch, each either a 64-harmonic additive voice or a PCM wave, with the formant filter, morphing, envelopes, LFOs, arpeggiator, effects and multi mode you know from the original.
@@ -50,6 +67,7 @@ No factory patches are included. Load your own .ka1, .kaa, .kba or .kca files, o
 ## Known limitations
 
 - This is a beta. Expect bugs, and keep copies of patches you care about.
+- Controller mode (editing a real K5000) is untested on real hardware. Back up your synth's banks before using it.
 - Some PCM waves are approximations of the originals, and some are not available yet.
 - Only Linux builds are available at the moment.
 
