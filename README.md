@@ -1,3 +1,13 @@
+No need to clone this repo yet, Source is being organized. So forgive me in advance.
+Don't hesitate to tell me about bugs.
+And get in touch if you own a K5000 and want to help improve this project.
+OSX is next, then Windows.
+This contains no ROMS or proprietary Kawai(tm) things,
+it's been coded from the ground up.
+You need to get your own presets or make your own if you're brave because this is one of the most complex synths ever made.
+Owners of real Kawai K5000 synths know what I'm talking about.
+Even describing the scope of this project is dizzying.
+
 # Klangfärg
 
 An additive and PCM synthesizer plugin compatible with Kawai K5000 patches, by AmateurToolsDSP.
