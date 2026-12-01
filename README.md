@@ -4,7 +4,7 @@ An additive and PCM synthesizer plugin compatible with Kawai K5000 patches, by A
 
 **Klangfärg is an emulation that closely matches the behavior of the original K5000.** It was rebuilt from measurements of how the real instrument's operating system and sound engine behave, and tuned by ear and by comparison against recordings of the real synth, so that K5000 patches sound and respond the way they do on the hardware.
 
-Status: **public beta**. Linux only for now (CLAP, VST3 and Standalone). Tested in REAPER. macOS is next, then Windows.
+Status: **public beta**. Linux and OSX only for now (CLAP, VST3 and Standalone). Tested in REAPER. macOS is next, then Windows.
 
 > No need to clone this repo yet: the source is being organized, so forgive me in advance.
 > Don't hesitate to tell me about bugs.
