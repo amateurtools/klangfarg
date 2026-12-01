@@ -1,24 +1,65 @@
-No need to clone this repo yet, Source is being organized. So forgive me in advance.
-Don't hesitate to tell me about bugs.
-And get in touch if you own a K5000 and want to help improve this project.
-OSX is next, then Windows.
-This contains no ROMS or proprietary Kawai(tm) things,
-it's been coded from the ground up.
-You need to get your own presets or make your own if you're brave because this is one of the most complex synths ever made.
-Owners of real Kawai K5000 synths know what I'm talking about.
-Even describing the scope of this project is dizzying.
-
 # Klangfärg
 
 An additive and PCM synthesizer plugin compatible with Kawai K5000 patches, by AmateurToolsDSP.
 
-Status: public beta. Linux only for now. Tested in REAPER.
+**Klangfärg is an emulation that closely matches the behavior of the original K5000.** It was rebuilt from measurements of how the real instrument's operating system and sound engine behave, and tuned by ear and by comparison against recordings of the real synth, so that K5000 patches sound and respond the way they do on the hardware.
+
+Status: **public beta**. Linux only for now (CLAP, VST3 and Standalone). Tested in REAPER. macOS is next, then Windows.
+
+> No need to clone this repo yet: the source is being organized, so forgive me in advance.
+> Don't hesitate to tell me about bugs.
+> If you own a real K5000 and want to help improve this project, please get in touch.
+
+## What you need to know first
+
+- Klangfärg contains **no ROMs and nothing proprietary from Kawai™**. It is written from the ground up.
+- You need to bring your own presets, or make your own if you're brave. The K5000 is one of the most complex synthesizers ever made (up to six sources per patch, 128 harmonics per additive source with their own envelopes, a formant filter, morphing, multi mode, and more), and owners of the real thing know what that means. Even describing the scope of this project is dizzying.
+- Presets and banks in Kawai's own formats (`.ka1`, `.kaa`, `.kba`, `.kca` and SysEx dumps) load and save unchanged.
 
 ## Warning: early beta
 
 This software is provided as is, without warranty of any kind. You use it at your own risk, and the author is not liable for any damage or data loss that results from using it.
 
 Controlling a real K5000 has not been tested on real hardware yet. If you use Klangfärg to edit your synth, back up all of its banks first.
+
+## What it is
+
+Klangfärg plays K5000-style sounds: up to six sources per patch, each either a 64-harmonic additive voice or a PCM wave, with the formant filter, morphing, envelopes, LFOs, arpeggiator, effects and multi mode you know from the original.
+
+It is a high-level emulation. It is not a chip or ROM emulation, and it needs no Kawai ROMs, OS files or factory data.
+
+## Features
+
+- Use it as a synth on its own, in your DAW or as a standalone application.
+- Use it as an editor and controller for a real K5000: edits are sent as SysEx.
+- Loads and saves Kawai's own formats (`.ka1`, `.kaa`, `.kba`, `.kca` and SysEx dumps) without changing them.
+- Additive editor for harmonics, harmonic envelopes and the formant filter.
+- Source, filter, amplifier, pitch and LFO editing, arpeggiator, effects, multi mode and a preset library.
+- A companion effects plugin, Klangfärg FX, with the K5000 effect algorithms.
+
+## Setting it up (Linux)
+
+1. **Install the plugin.** Copy the files to your plugin folders:
+   - `Klangfarg.clap` to `~/.clap/`
+   - `Klangfarg.vst3` to `~/.vst3/`
+   - or run the Standalone application directly, which needs no installation.
+2. **Rescan in your host.** In REAPER: Options > Preferences > Plug-ins > VST (or CLAP) > Re-scan. Add Klangfärg to a track as an instrument and arm the track for MIDI input.
+3. **Load a patch.** Open the LIBRARY page, or use LOAD / SAVE on the PATCH page, and pick a `.ka1` patch or a `.kaa` / `.kba` bank. Without a MIDI keyboard you can play from the on-screen keyboard, or from the computer keyboard (A W S E D F T G Y H U J K).
+4. **PCM sources need a SoundFont.** Additive sources need nothing extra, but PCM sources play their waves from a SoundFont. Use GLOBAL > DISK > LOAD SOUNDFONT to choose one (a General MIDI SoundFont such as GeneralUser GS works), or drop `.sf2` files in the `soundfonts` folder inside the data folder below and press RESCAN. Klangfärg's own generated waves live in `k5k_custom.sf2` in the same data folder.
+
+### Where your files live
+
+Klangfärg keeps its files in one folder per purpose:
+
+- Settings: `~/.config/AmateurToolsDSP/Klangfarg/`
+- Data: `~/.local/share/AmateurToolsDSP/Klangfarg/`
+  - `user/` holds your presets, banks, multis, `favorites.txt`, and everything you save from the plugin. Resynth patches are saved under `user/presets/resynth/`.
+  - `user/custom wavs/` holds your own PCM waves: name a file `<wave number> <name>.wav` and it replaces that K5000 PCM wave (press GLOBAL > DISK > RESCAN).
+  - `user/source presets/` holds source presets saved from the SOURCES page.
+  - `factory/` is read-only.
+  - `soundfonts/` is where `.sf2` files go.
+
+If you used an earlier version that kept these files in a `K5000` folder, Klangfärg moves that folder to `Klangfarg` the first time it starts.
 
 ## What it sends to your MIDI gear
 
@@ -31,81 +72,30 @@ Controlling a real K5000 has not been tested on real hardware yet. If you use Kl
 - Besides SysEx it sends only ordinary MIDI: notes, wheels, MIDI thru from your host, and bank select plus program change when you pick a patch. On any other synth those can only play notes or switch patches; they cannot change its memory.
 - It never sends firmware or operating system data.
 
-## What it is
+## Reporting bugs
 
-Klangfärg plays K5000-style sounds: up to six sources per patch, each either a 64-harmonic additive voice or a PCM wave, with the formant filter, morphing, envelopes, LFOs, arpeggiator, effects and multi mode you know from the original.
-
-It is a high-level emulation. It was rebuilt from measurements of how the original instrument's operating system behaves. It is not a chip or ROM emulation, and it needs no Kawai ROMs, OS files or factory data.
-
-## Features
-
-- Use it as a synth on its own, in your DAW or as a standalone application.
-- Use it as an editor and controller for a real K5000: edits are sent as SysEx.
-- Loads and saves Kawai's own formats (.ka1, .kaa, .kba, .kca and SysEx dumps) without changing them.
-- Additive editor for harmonics, harmonic envelopes and the formant filter.
-- A separate effects plugin with the K5000 effects, for use on any track.
-
-## Formats
-
-- CLAP
-- VST3
-- Standalone
-
-## Installing
-
-1. Download the latest release from the Releases page.
-2. Copy the `.clap` file to `~/.clap/`.
-3. Copy the `.vst3` folder to `~/.vst3/`.
-4. Optionally, put the standalone program anywhere you like.
-5. Rescan plugins in your host.
-
-## Before you play: load a SoundFont
-
-Most PCM waves play from a General MIDI SoundFont (.sf2) of your choice. One is not included. A free option is GeneralUser GS.
-
-Load it in the plugin under GLOBAL > PCM samples > LOAD..., or from the About screen (click the logo in the top-left corner). Additive sources, and the waves the plugin generates itself, play without one.
-
-## Patches
-
-No factory patches are included. Load your own .ka1, .kaa, .kba or .kca files, or receive patches from a K5000 over MIDI.
-
-## Your files
-
-- Settings: `~/.config/AmateurToolsDSP/K5000/`
-- Source presets, favourites and custom waves: `~/.local/share/AmateurToolsDSP/K5000/user/`
-
-## Known limitations
-
-- This is a beta. Expect bugs, and keep copies of patches you care about.
-- Controller mode (editing a real K5000) is untested on real hardware. Back up your synth's banks before using it.
-- Some PCM waves are approximations of the originals, and some are not available yet.
-- Only Linux builds are available at the moment.
-
-## Feedback
-
-Please report bugs and suggestions on the Issues page of this repository. Include the line you get from COPY INFO on the About screen, your host and what you did.
-
-## Support
-
-Klangfärg is made by one person. If it is useful to you, you can support its development on Patreon:
-https://www.patreon.com/c/amateurtools
+Bug reports are very welcome, and so are comparisons with a real K5000. Please say which host and version you use, which patch it happens with (attach the `.ka1` if you can), and what you expected to hear. Support and contact links are in the ABOUT window inside the plugin.
 
 ## License
 
-Klangfärg is free to download and use. © 2026 AmateurToolsDSP. All rights reserved. Please do not redistribute the files; link to this repository instead.
+Copyright © 2026 AmateurToolsDSP. All rights reserved.
 
-Third-party software:
+This public beta is provided free of charge for making music, and as is, without warranty of any kind (see the warning above). The source code has not been released yet; its license will be announced when it is published. Until then, please do not redistribute the plugin binaries or modify them without permission.
 
-- JUCE, used under the JUCE licence (Starter tier)
-- CLAP SDK, MIT licence
-- clap-juce-extensions, MIT licence
-- VST3 SDK, Steinberg VST3 licence
-- Comic Neue typeface, SIL Open Font License 1.1
+Klangfärg contains no Kawai ROMs, operating system files or factory data. Presets you load are yours and remain subject to their own authors' terms.
 
-The full licence texts are available in the plugin's About screen.
+### Third-party components
 
-## Trademarks
+Each license text can be read in the plugin: ABOUT > VIEW.
 
-Kawai and K5000 are trademarks of Kawai Musical Instruments Mfg. Co., Ltd. Klangfärg is not affiliated with or endorsed by Kawai. VST is a registered trademark of Steinberg Media Technologies GmbH.
+- JUCE 8.0.8 (JUCE license, Starter tier)
+- CLAP SDK (MIT)
+- clap-juce-extensions (MIT)
+- VST3 SDK (Steinberg VST3 license)
+- Comic Neue font (SIL Open Font License 1.1)
+
+### Trademarks
+
+Kawai and K5000 are trademarks of Kawai Musical Instruments Manufacturing Co., Ltd. VST is a trademark of Steinberg Media Technologies GmbH. CLAP is a trademark of its respective owners. Klangfärg is an independent project by AmateurToolsDSP and is not affiliated with, endorsed by, or sponsored by Kawai or Steinberg. The names are used only to say which instrument the plugin is compatible with.
 
 Made in Sweden.
