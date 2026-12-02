@@ -8,7 +8,7 @@ Some patches are quiet, some are loud, get ready to use the volume slider.
 An additive and PCM synthesizer plugin compatible with Kawai K5000 patches, by AmateurToolsDSP.
 
 
-Klangfärg is an emulation that closely matches the behavior of the original K5000. It was rebuilt from measurements of how the real instrument's operating system and sound engine behave, and tuned by ear and by comparison against recordings of the real synth, so that K5000 patches sound and respond the way they do on the hardware.
+Klangfärg is an emulation that closely matches the behavior of the original K5000. It was rebuilt from measurements of how the real instrument's operating system and sound engine behave, and tuned by ear and by comparison against recordings of the real synth, so that K5000 patches sound and respond the way they do on the hardware. Some patches do not sound the same as the original, such as Creaturz, so please bear with me as I find out why.
 
 
 Status: public beta. Linux and OSX only for now (CLAP, VST3 and Standalone). Tested in REAPER.
