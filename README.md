@@ -2,11 +2,11 @@ Klangfärg: An additive and PCM synthesizer plugin compatible with Kawai K5000 p
 
 Proudly made with 100% synthetic sloppy slop. Mmm sloppy goodness. Dogmatic prudes are welcome to do their worst on all the forums. Some ideas for angry comments are "Ugh more a.i. slop" or "If I no get the source code, I no download it for free" or "This is trash, I only like pirating cracks with a high retail value."
 
+Ok sorry I had to do that anti-hater filter to show snobs the door. If you're still here, welcome to read on.
+
 TLDR: start finding presets, find a good .sf2 General MIDI soundfont.
 I recommend this one: https://github.com/mrbumpy409/GeneralUser-GS/blob/main/GeneralUser-GS.sf2
 Some patches are quiet, some are loud, get ready to use the volume slider.
-
-Ok sorry I had to do that anti-hater filter to show snobs the door.
 
 This is on the way to being good and usable, and it is in public beta because it can use opinions.
 
