@@ -1,29 +1,20 @@
-Klangfärg
+Klangfärg: An additive and PCM synthesizer plugin compatible with Kawai K5000 patches, by AmateurToolsDSP.
 
 TLDR: start finding presets, find a good .sf2 General MIDI soundfont.
 I recommend this one: https://github.com/mrbumpy409/GeneralUser-GS/blob/main/GeneralUser-GS.sf2
 Some patches are quiet, some are loud, get ready to use the volume slider.
 
-
-An additive and PCM synthesizer plugin compatible with Kawai K5000 patches, by AmateurToolsDSP.
-
+This is on the way to being good and usable, and it is in public beta because it can use opinions.
 
 Klangfärg is an emulation that closely matches the behavior of the original K5000. It was rebuilt from measurements of how the real instrument's operating system and sound engine behave, and tuned by ear and by comparison against recordings of the real synth, so that K5000 patches sound and respond the way they do on the hardware. Some patches do not sound the same as the original, such as Creaturz, so please bear with me as I find out why.
 
-
 Status: public beta. Linux and OSX only for now (CLAP, VST3 and Standalone). Tested in REAPER.
-
-
 
 No need to clone this repo yet: the source is being organized, so forgive me in advance.
 Don't hesitate to tell me about bugs.
 If you own a real K5000 and want to help improve this project, please get in touch.
 
-
-
-
 Screenshots
-
 
 Click a thumbnail to see it full size.
 
