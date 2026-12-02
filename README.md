@@ -1,5 +1,7 @@
 Klangfärg
 
+TLDR: start finding presets, find a good .sf2 General MIDI soundfont. I recommend this one: https://github.com/mrbumpy409/GeneralUser-GS/blob/main/GeneralUser-GS.sf2
+
 
 An additive and PCM synthesizer plugin compatible with Kawai K5000 patches, by AmateurToolsDSP.
 
@@ -8,7 +10,6 @@ Klangfärg is an emulation that closely matches the behavior of the original K50
 
 
 Status: public beta. Linux and OSX only for now (CLAP, VST3 and Standalone). Tested in REAPER.
-
 
 
 
