@@ -1,6 +1,8 @@
 Klangfärg
 
-TLDR: start finding presets, find a good .sf2 General MIDI soundfont. I recommend this one: https://github.com/mrbumpy409/GeneralUser-GS/blob/main/GeneralUser-GS.sf2
+TLDR: start finding presets, find a good .sf2 General MIDI soundfont.
+I recommend this one: https://github.com/mrbumpy409/GeneralUser-GS/blob/main/GeneralUser-GS.sf2
+Some patches are quiet, some are loud, get ready to use the volume slider.
 
 
 An additive and PCM synthesizer plugin compatible with Kawai K5000 patches, by AmateurToolsDSP.
