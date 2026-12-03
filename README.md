@@ -51,7 +51,7 @@ Click a thumbnail to see it full size.
   </tr>
   <tr>
     <td align="center"><a href="laws.jpg"><img src="laws.jpg" width="300" alt="Laws"></a><br>Laws</td>
-    <td></td>
+    <td align="center"><a href="info.jpg"><img src="info.jpg" width="300" alt="info"></a><br>info</td>
     <td></td>
   </tr>
 </table>
