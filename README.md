@@ -2,25 +2,16 @@ Klangfärg: An additive and PCM synthesizer plugin compatible with Kawai K5000 p
 
 Recent fixes in 0.2.3:
 
-Init Patch button
-
-Fixed effects algo1
-
-Drag and drop swap effects
-
-movable gui keyboard and keyzones follow
-
-Removed redundant effects internals
-
-Tuning up of the effects
-
-Highlight missing PCMs
-
-Merge Multi and Single under Patch tab
-
-Perform page tweaks
-
-Removed internal clip before main output (bug)
+Init Patch button,
+Fixed effects algo1,
+Drag and drop swap effects,
+movable gui keyboard and keyzones follow,
+Removed redundant effects internals,
+Tuning up of the effects,
+Highlight missing PCMs,
+Merge Multi and Single under Patch tab,
+Perform page tweaks,
+Removed internal clip before main output (bug),
 
 Under construction:
 Resynthesis page - turn any audio file into a compatible (but primitive) additive source or patch
