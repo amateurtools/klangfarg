@@ -1,5 +1,9 @@
 Klangfärg: An additive and PCM synthesizer plugin compatible with Kawai K5000 patches, by AmateurToolsDSP.
 
+No need to clone this repo yet: the source is being organized, so forgive me in advance.
+Don't hesitate to tell me about bugs.
+If you own a real K5000 and want to help improve this project, please get in touch.
+
 Proudly made with 100% synthetic sloppy slop. Mmm sloppy goodness. Dogmatic prudes are welcome to do their worst on all the forums. Some ideas for angry comments are "Ugh more a.i. slop" or "If I no get the source code, I no download it for free" or "This is trash, I only like pirating cracks with a high retail value."
 
 Ok sorry I had to do that anti-hater filter to show snobs the door. If you're still here, welcome to read on.
@@ -13,10 +17,6 @@ This is on the way to being good and usable, and it is in public beta because it
 Klangfärg is an emulation that closely matches the behavior of the original K5000. It was rebuilt from measurements of how the real instrument's operating system and sound engine behave, and tuned by ear and by comparison against recordings of the real synth, so that K5000 patches sound and respond the way they do on the hardware. Some patches do not sound the same as the original, such as Creaturz, so please bear with me as I find out why.
 
 Status: public beta. Linux and OSX only for now (CLAP, VST3 and Standalone). Tested in REAPER.
-
-No need to clone this repo yet: the source is being organized, so forgive me in advance.
-Don't hesitate to tell me about bugs.
-If you own a real K5000 and want to help improve this project, please get in touch.
 
 Screenshots
 
