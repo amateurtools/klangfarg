@@ -11,6 +11,10 @@ An additive and PCM synthesizer plugin compatible with Kawai K5000 patches.<br>
 
 ---
 
+## Note about Public Beta
+
+Without feedback, the developer is mostly guessing about how the software behaves outside their own setup. Early users help uncover problems and show which features actually matter—but the key is whether the developer listens, reproduces issues, and follows through with fixes.
+
 ## About
 
 Klangfärg is an emulation that closely matches the behavior of the original Kawai K5000. It was rebuilt from measurements of how the real instrument's operating system and sound engine behave. It was then tuned by ear and by comparison against recordings of the real synth, so that K5000 patches sound and respond as they do on the hardware.
