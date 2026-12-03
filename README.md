@@ -11,9 +11,11 @@ An additive and PCM synthesizer plugin compatible with Kawai K5000 patches.<br>
 
 ---
 
-## Note about Public Beta
+<h1 align="center">Note about Public Beta</h1>
 
+<p align="center">
 Without feedback, the developer is mostly guessing about how the software behaves outside their own setup. Early users help uncover problems and show which features actually matter—but the key is whether the developer listens, reproduces issues, and follows through with fixes.
+</p>
 
 ## About
 
