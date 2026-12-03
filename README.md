@@ -1,7 +1,70 @@
-# Klangfärg
+<h1 align="center">Klangfärg</h1>
 
-An additive and PCM synthesizer plugin compatible with Kawai K5000 patches.
-*By AmateurToolsDSP.*
+<p align="center">
+An additive and PCM synthesizer plugin compatible with Kawai K5000 patches.<br>
+<sub>by AmateurToolsDSP</sub>
+</p>
+
+<p align="center">
+<strong>Public beta</strong> &nbsp;·&nbsp; CLAP · VST3 · Standalone &nbsp;·&nbsp; Linux and macOS &nbsp;·&nbsp; Tested in REAPER
+</p>
+
+---
+
+## About
+
+Klangfärg is an emulation that closely matches the behavior of the original Kawai K5000. It was rebuilt from measurements of how the real instrument's operating system and sound engine behave. It was then tuned by ear and by comparison against recordings of the real synth, so that K5000 patches sound and respond as they do on the hardware.
+
+Some patches do not yet sound the same as the original, Creaturz among them. I am working out why, and your patience is appreciated.
+
+The design goal is an instrument you can learn without a manual. There is some way to go before that is true.
+
+## Getting Started
+
+1. Load some presets from the Library.
+2. Find a good General MIDI SoundFont (`.sf2`) for the PCM sources and place it in the `soundfonts/` folder (see [Files](#where-klangfärg-keeps-its-files)). I recommend [GeneralUser GS](https://github.com/mrbumpy409/GeneralUser-GS/blob/main/GeneralUser-GS.sf2).
+3. Play. Patch levels vary from quiet to loud, so keep the volume slider within reach.
+
+## Screenshots
+
+Click a thumbnail to view it at full size.
+
+<table>
+<tr>
+<td align="center"><a href="main.jpg"><img src="main.jpg" width="300" alt="Main"></a><br>Main</td>
+<td align="center"><a href="patch.jpg"><img src="patch.jpg" width="300" alt="Patch"></a><br>Patch</td>
+<td align="center"><a href="add_edit.jpg"><img src="add_edit.jpg" width="300" alt="Additive editor"></a><br>Additive editor</td>
+</tr>
+<tr>
+<td align="center"><a href="formant_edit.jpg"><img src="formant_edit.jpg" width="300" alt="Formant editor"></a><br>Formant editor</td>
+<td align="center"><a href="library.jpg"><img src="library.jpg" width="300" alt="Library"></a><br>Library</td>
+<td align="center"><a href="resynth.jpg"><img src="resynth.jpg" width="300" alt="Resynth"></a><br>Resynth</td>
+</tr>
+<tr>
+<td align="center"><a href="arp.jpg"><img src="arp.jpg" width="300" alt="Arpeggiator"></a><br>Arpeggiator</td>
+<td align="center"><a href="effects.jpg"><img src="effects.jpg" width="300" alt="Effects"></a><br>Effects</td>
+<td align="center"><a href="global.jpg"><img src="global.jpg" width="300" alt="Global"></a><br>Global</td>
+</tr>
+</table>
+
+---
+
+## What's New in 0.2.3
+
+- Init Patch button
+- Effects Algorithm 1 routing fixed
+- Drag and drop to swap effects
+- Movable on-screen keyboard, with key zones that follow it
+- Redundant effects internals removed
+- Effects tuning
+- Missing PCM waves are highlighted
+- Multi and Single merged under the Patch tab
+- Perform page refinements
+- Fixed an internal clip before the main output
+
+## In Development
+
+**Resynthesis page.** Turn any audio file into a compatible, if primitive, additive source or patch.
 
 ---
 
@@ -39,15 +102,17 @@ Inside the data folder:
 
 ---
 
-## Reporting Bugs
+## Feedback and Bug Reports
 
-Bug reports are very welcome, and so are comparisons with a real K5000. Please include:
+This project is in public beta because it benefits from outside opinions. Bug reports are very welcome, and so are comparisons with a real K5000. Please include:
 
 - which host and version you use
 - which patch it happens with (attach the `.ka1` if you can)
 - what you expected to hear
 
-Support and contact links are in the **ABOUT** window inside the plugin.
+Support and contact links are in the **ABOUT** window inside the plugin, and on the project's Patreon: <https://www.patreon.com/c/amateurtools>. More of my work is at [github.com/amateurtools](https://github.com/amateurtools).
+
+If you own a real K5000 and would like to help improve the emulation, please get in touch.
 
 ---
 
@@ -55,11 +120,9 @@ Support and contact links are in the **ABOUT** window inside the plugin.
 
 Copyright © 2026 AmateurToolsDSP. All rights reserved.
 
-This public beta is provided free of charge for making music, and *as is*, without warranty of any kind. The source code has not been released yet; its license will be announced when it is published. Until then, please do not redistribute the plugin binaries or modify them without permission.
+This public beta is provided free of charge for making music, and *as is*, without warranty of any kind. The source code has not been released yet; its license will be announced when it is published. There is no need to clone the repository yet, as the source is still being organized. Until it is released, please do not redistribute the plugin binaries or modify them without permission.
 
 Klangfärg contains no Kawai ROMs, operating system files or factory data. Presets you load are yours and remain subject to their own authors' terms.
-
----
 
 ## Third-Party Components
 
@@ -68,4 +131,17 @@ Each license text can be read in the plugin under **ABOUT › VIEW**.
 | Component              | License                                        |
 |------------------------|------------------------------------------------|
 | JUCE 8.0.8             | JUCE license (Starter tier)                    |
-| CLAP SDK               |
+| CLAP SDK               | MIT                                            |
+| clap-juce-extensions   | MIT                                            |
+| VST3 SDK               | Steinberg VST3 license                         |
+| [Comic Neue](https://fonts.google.com/specimen/Comic%20Neue) (font) | SIL Open Font License 1.1 |
+
+## Trademarks
+
+Kawai and K5000 are trademarks of Kawai Musical Instruments Manufacturing Co., Ltd. VST is a trademark of Steinberg Media Technologies GmbH. CLAP is a trademark of its respective owners.
+
+Klangfärg is an independent project by AmateurToolsDSP and is not affiliated with, endorsed by, or sponsored by Kawai or Steinberg. The names are used only to say which instrument the plugin is compatible with.
+
+---
+
+<p align="center"><sub>Made in Sweden.</sub></p>
