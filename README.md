@@ -4,10 +4,6 @@ No need to clone this repo yet: the source is being organized, so forgive me in 
 Don't hesitate to tell me about bugs.
 If you own a real K5000 and want to help improve this project, please get in touch.
 
-Proudly made with 100% synthetic sloppy slop. Mmm sloppy goodness. Dogmatic prudes are welcome to do their worst on all the forums. Some ideas for angry comments are "Ugh more a.i. slop" or "If I no get the source code, I no download it for free" or "This is trash, I only like pirating closed source cracks with a high retail value."
-
-Ok sorry I had to do that anti-hater filter to show snobs the door. If you're still here, welcome to read on.
-
 TLDR: start finding presets, find a good .sf2 General MIDI soundfont.
 I recommend this one: https://github.com/mrbumpy409/GeneralUser-GS/blob/main/GeneralUser-GS.sf2
 Some patches are quiet, some are loud, get ready to use the volume slider.
