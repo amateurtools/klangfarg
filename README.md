@@ -22,6 +22,7 @@ If you own a real K5000 and want to help improve this project, please get in tou
 TLDR: start finding presets, find a good .sf2 General MIDI soundfont.
 I recommend this one: https://github.com/mrbumpy409/GeneralUser-GS/blob/main/GeneralUser-GS.sf2
 Some patches are quiet, some are loud, get ready to use the volume slider.
+I'm trying to design it so you don't need a book to figure out how it works, and there's some way to go before then.
 
 This is on the way to being good and usable, and it is in public beta because it can use opinions.
 
