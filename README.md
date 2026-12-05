@@ -10,7 +10,7 @@ An additive and PCM synthesizer plugin compatible with Kawai K5000 patches.<br>
 </p>
 
 ---
-Important: Presets made for this are varied in their sound levels so watch the volume. I need to figure out why and until I figure that out, I need to put some kind of volume level protection in this, and I have not done that yet. You should put a limiter after this until I figure out what to do about it. I don't have the original synth so there are measurements I cannot do now.
+Important: Presets made for this are wildly varied in their sound levels so watch the volume. I need to figure out why and until I figure that out, I need to put some kind of volume level protection in this, and I have not done that yet. You should put a limiter after this until I figure out what to do about it. I don't have the original synth so there are measurements I cannot do now.
 ---
 
 <h1 align="center">Note about Public Beta</h1>
