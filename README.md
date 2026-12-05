@@ -18,7 +18,7 @@ Important: Presets made for this are wildly varied in their sound levels so watc
 <p align="center">
 I used to own the original synth. I do not now. However, one of the most important features of Klangfärg is that it can be used to program the real unit via sysex. This needs to be tested. It does not flash the OS or anything like that, it strictly sends sysex control messages like SoundDiver or Midiquest or Ctrlr. but you want to back up your banks on your real K5000 if you haven't already before you test in GLOBAL > Controller Mode
   
-Ever wonder how it would be if you could create a preset on your hardware K5000 from an audio clip?
+Ever wonder how it would be if you could create a preset on your hardware K5000 from an audio clip? Now you can, and this feature itself has its own evolutionary trajectory and it has begun.
 
 I'm hoping that Klangfärg, in the right sound designer's hands, can be used to create new presets for a classic synth that had more potential than it was ever fully able to realize due to its complexity and difficulty.
 </p>
