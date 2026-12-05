@@ -10,7 +10,7 @@ An additive and PCM synthesizer plugin compatible with Kawai K5000 patches.<br>
 </p>
 
 ---
-Important: Some of the presets you may find on the internet are very loud. Until I figure out why, you should put a limiter after Klangfärg. Many of the effects are provisional and will require revision one by one, which will happen in due time. The DEMO button does not play the K5000 jukebox but it places the unit on standby and it will play the K5000 demo midi tracks if placed into your DAW. The beginning of those MIDI files are silent but contain sysex that instructs either the K5000 or Klangfärg to play the demos. 
+Important: Some of the presets you may find on the internet are very loud. Until I figure out why, you should put a limiter after Klangfärg. Many of the effects are provisional and will require revision one by one, which will happen in due time. The DEMO button does not play the K5000 jukebox but it places the unit on standby and it will play the K5000 demo midi tracks if placed into your DAW. The beginning of those MIDI files are silent but contain sysex that instructs either the K5000 or Klangfärg to play the demos. VST3 apparently does not work with incoming sysex though, so use the CLAP plugin to do this. I might discontinue vst in future versions for this reason.
 ---
 
 <h1 align="center">Note about Public Beta</h1>
