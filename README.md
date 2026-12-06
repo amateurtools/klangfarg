@@ -25,7 +25,9 @@ I'm hoping that Klangfärg, in the right sound designer's hands, can be used to 
 
 ## About
 
+<p align="center">
 Klangfärg is an emulation that closely matches the behavior of the original Kawai K5000. It was rebuilt from measurements of how the real instrument's operating system and sound engine behave. It was then tuned by ear and by comparison against recordings of the real synth, so that K5000 patches sound and respond as they do on the hardware. Not transpiled or anything like that because there's no existing dsp out there anyway. There isn't even a reliable way to know things like decibel scales, actual ranges of parameters even if you know all the parameter bytes. The filters are all a result of trial and error. The effects are stand-ins. 
+</p>
 
 Some patches do not yet sound right, Creaturz among them. 
 
