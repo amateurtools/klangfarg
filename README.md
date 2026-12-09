@@ -1,6 +1,6 @@
 "BREAKING NEWS: News Wire 9 December 2026:
 
-Investors were jostled by AmateurTools' sudden announcement that Klangfärg is being reclassified as Alfa, not Beta, as previously promised. Critics have called the move 'amateurish' and the privately traded company who has more than a million subscribers on Patreon, has the duty of holding the CEO to account. Some calls have been made for the CEO's resignation in the wake of the scandal which is now being called 'Betagate' but there has been no official comment from AmateurTools on the matter."
+Investors were jostled by AmateurTools' sudden announcement that Klangfärg is being reclassified as Alfa, not Beta, as previously promised. Critics have called the move 'amateurish' and the privately traded company who reportedly has more than a million subscribers on Patreon, has the duty of holding the CEO to account. Some calls have been made for the CEO's resignation in the wake of the scandal which is now being called 'Betagate' but there has been no official comment from AmateurTools on the matter."
 
 <h1 align="center">Klangfärg</h1>
 <p align="center">An additive and PCM synthesizer plugin compatible with Kawai K5000 patches.<br><sub>by AmateurToolsDSP</sub></p>
