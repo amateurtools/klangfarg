@@ -1,6 +1,6 @@
 "BREAKING NEWS: News Wire 9 December 2026:
 
-Investors were jostled by AmateurTools' sudden announcement that Klangfärg is being reclassified as Alpha, not Beta, as previously promised. Critics have called the move 'amateurish' and the privately traded company who has more than a million subscribers on Patreon, has the duty of holding the CEO to account. Some calls have been made for the CEO's resignation in the wake of the scandal which is now being called 'Betagate' but there has been no official comment from AmateurTools on the matter."
+Investors were jostled by AmateurTools' sudden announcement that Klangfärg is being reclassified as Alfa, not Beta, as previously promised. Critics have called the move 'amateurish' and the privately traded company who has more than a million subscribers on Patreon, has the duty of holding the CEO to account. Some calls have been made for the CEO's resignation in the wake of the scandal which is now being called 'Betagate' but there has been no official comment from AmateurTools on the matter."
 
 <h1 align="center">Klangfärg</h1>
 <p align="center">An additive and PCM synthesizer plugin compatible with Kawai K5000 patches.<br><sub>by AmateurToolsDSP</sub></p>
@@ -14,7 +14,7 @@ The **DEMO** button does not play the K5000 jukebox, but it places the unit on s
 
 ---
 
-<h2 align="center">Note about Public Beta</h2>
+<h2 align="center">Note about Public Alfa</h2>
 
 <p align="center">I useta own the original synth. I don't now (waiting till I get rich and famous.) However, one of the most important features of Klangfärg is that it can be used to program the real unit via SysEx. This needs to be tested. It does not flash the OS or anything that could conceivably brick your K5000 or some other synth downwind; it strictly sends SysEx control messages pre-appended with the manufacturer's byte like SoundDiver, MidiQuest, or Ctrlr—though you should back up your banks on your real K5000 if you haven't already if you try to write a bank directly to your hardware over MIDI which is still untested so tread lightly. Ever wonder how it would be if you could create a preset on your hardware K5000 from an audio clip? Now you can, and the Resynthesis feature itself has its own evolutionary trajectory and has begun. There's lots and lots of approaches to resynthesizing stuff even with 64 band additive each with 4 or so envelope points and deserves more research and trials. I'm hoping that Klangfärg, in the right sound designer's hands, can be used to create new presets for a classic synth that had more potential than it was ever fully able to realize due to its complexity and difficulty.</p>
 
