@@ -1,3 +1,5 @@
+14 December update: We've been in contact with Snupps at https://www.youtube.com/@snuppssynthchannel and since he uses Windows, a Windows build is coming a.s.a.p. Snupps is notable for his works with the K5000 on Youtube.
+
 13 December 2026: what's going on:
 
 Working on Phaser effect: the LFO of it was sine, didn't like that so changed to tri. The phaser was making a peak and I like notch, so switched to a 'Small Stone' type. Not released yet but it's better. Working on Chorus because it sounded too much like a phaser like a lot of cheap bad choruses do. I've made it more lush and am continuing to lushify it. These effects should be released as 'guitar pedal' type effects which will be alacarte later. Thanks for your enthusiasm and generosity, I'm in a new tax bracket now that half the world's population have subscribed to my Patreon.
@@ -8,7 +10,7 @@ Investors were jostled by AmateurTools' sudden announcement that Klangfärg is b
 
 <h1 align="center">Klangfärg</h1>
 <p align="center">An additive and PCM synthesizer plugin compatible with Kawai K5000 patches.<br><sub>by AmateurToolsDSP</sub></p>
-<p align="center"><strong>Public beta</strong> &nbsp;&middot;&nbsp; CLAP &middot; VST3 &middot; Standalone &nbsp;&middot;&nbsp; Linux and macOS &nbsp;&middot;&nbsp; Tested in REAPER</p>
+<p align="center"><strong>Public ALFA(tm)</strong> &nbsp;&middot;&nbsp; CLAP &middot; VST3 &middot; Standalone &nbsp;&middot;&nbsp; Linux and macOS &nbsp;&middot;&nbsp; Tested in REAPER</p>
 
 ---
 
@@ -104,7 +106,7 @@ Inside the data folder:
 - It sends MIDI only in **CONTROLLER MODE**, and only to the MIDI output you route it to in your host. Turning CONTROLLER MODE on asks for confirmation first.
 - **Edits** are sent as Kawai K5000 SysEx parameter changes. They change only the patch being edited on the K5000; nothing is stored in its memory.
 - **SEND PATCH** replaces the patch being edited on the K5000 with the one on the panel. It asks for confirmation first.
-- **Whole-bank send and receive** is not active in this beta. When it is, sending a bank will replace that bank in the K5000's memory, and it will ask for confirmation and offer to receive a backup first.
+- **Whole-bank send and receive** is not active in this . When it is, sending a bank will replace that bank in the K5000's memory, and it will ask for confirmation and offer to receive a backup first.
 - Every SysEx message carries Kawai's maker ID and the K5000's model ID. Synths from other makers, and other Kawai models, ignore them.
 - Besides SysEx, it sends only ordinary MIDI: notes, wheels, MIDI thru from your host, and bank select plus program change when you pick a patch. On any other synth these can only play notes or switch patches; they cannot change its memory.
 - It never sends firmware or operating system data.
@@ -113,7 +115,7 @@ Inside the data folder:
 
 ## Feedback and Bug Reports
 
-This project is in public beta because it benefits from outside opinions. Bug reports are very welcome, and so are comparisons with a real K5000. Please include:
+This project is in public 'ALFA' (sic) because it benefits from outside opinions. Bug reports are very welcome, and so are comparisons with a real K5000. Please include:
 
 - which host and version you use
 - which patch it happens with (attach the `.ka1` if you can)
@@ -129,7 +131,7 @@ If you own a real K5000 and would like to help improve the emulation, please get
 
 Copyright © 2026 AmateurToolsDSP. All rights reserved.
 
-This public beta is provided free of charge for making music, and *as is*, without warranty of any kind. The source code has not been released yet; its license will be announced when it is published. There is no need to clone the repository yet, as the source is still being organized. Until it is released, please do not redistribute the plugin binaries or modify them without permission.
+This public ALFA is provided free of charge for making music, and *as is*, without warranty of any kind. The source code has not been released yet; its license will be announced when it is published. There is no need to clone the repository yet, as the source is still being organized. Until it is released, please do not redistribute the plugin binaries or modify them without permission.
 
 Klangfärg contains no Kawai ROMs, operating system files or factory data. Presets you load are yours and remain subject to their own authors' terms.
 
