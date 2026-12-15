@@ -1,8 +1,11 @@
 0.2.7:
 
 User bank saving bugfix
+
 better phaser and chorus (wip)
+
 no more vst3: doesn't do sysex
+
 au added for osx for use with Logic
 
 <h1 align="center">Klangfärg</h1>
