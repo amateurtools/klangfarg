@@ -1,12 +1,9 @@
-14 December update: We've been in contact with Snupps at https://www.youtube.com/@snuppssynthchannel and since he uses Windows, a Windows build is coming a.s.a.p. Snupps is notable for his works with the K5000 on Youtube.
+0.2.7:
 
-13 December 2026: what's going on:
-
-Working on Phaser effect: the LFO of it was sine, didn't like that so changed to tri. The phaser was making a peak and I like notch, so switched to a 'Small Stone' type. Not released yet but it's better. Working on Chorus because it sounded too much like a phaser like a lot of cheap bad choruses do. I've made it more lush and am continuing to lushify it. These effects should be released as 'guitar pedal' type effects which will be alacarte later. Thanks for your enthusiasm and generosity, I'm in a new tax bracket now that half the world's population have subscribed to my Patreon.
-
-"BREAKING NEWS: News Wire 9 December 2026:
-
-Investors were jostled by AmateurTools' sudden announcement that Klangfärg is being reclassified as Alfa, not Beta, as previously promised. Critics have called the move 'amateurish' and the privately traded company who reportedly has more than a million subscribers on Patreon, has the duty of holding the CEO to account. Some calls have been made for the CEO's resignation in the wake of the scandal which is now being called 'Betagate' but there has been no official comment from AmateurTools on the matter."
+User bank saving bugfix
+better phaser and chorus (wip)
+no more vst3: doesn't do sysex
+au added for osx for use with Logic
 
 <h1 align="center">Klangfärg</h1>
 <p align="center">An additive and PCM synthesizer plugin compatible with Kawai K5000 patches.<br><sub>by AmateurToolsDSP</sub></p>
