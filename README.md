@@ -6,7 +6,7 @@ better phaser and chorus (wip)
 
 no more vst3: doesn't do sysex
 
-au added for osx for use with Logic
+au added for osx for use with Logic. does au play well with sysex? i don't know. use CLAP. 
 
 <h1 align="center">Klangfärg</h1>
 <p align="center">An additive and PCM synthesizer plugin compatible with Kawai K5000 patches.<br><sub>by AmateurToolsDSP</sub></p>
