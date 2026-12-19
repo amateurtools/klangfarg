@@ -10,7 +10,7 @@ au added for osx for use with Logic. does au play well with sysex? i don't know.
 
 <h1 align="center">Klangfärg</h1>
 <p align="center">An additive and PCM synthesizer plugin compatible with Kawai K5000 patches.<br><sub>by AmateurToolsDSP</sub></p>
-<p align="center"><strong>Public ALFA(tm)</strong> &nbsp;&middot;&nbsp; CLAP &middot; VST3 &middot; Standalone &nbsp;&middot;&nbsp; Linux and macOS &nbsp;&middot;&nbsp; Tested in REAPER</p>
+<p align="center"><strong>Public ALFA(tm)</strong> &nbsp;&middot;&nbsp; CLAP &middot; VST3 &middot; Standalone &nbsp;&middot;&nbsp; Linux and macOS &nbsp;&middot;&nbsp; Tested in REAPER &nbsp;&middot;&nbsp; Skeuomorphic LED</p>
 
 ---
 
