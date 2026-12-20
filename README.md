@@ -1,3 +1,13 @@
+updates imminent in 0.2.8
+
+fix user preset issues
+
+simpler additive edit page
+
+source solo follows which source you're editing
+
+more
+
 0.2.7:
 
 User bank saving bugfix
