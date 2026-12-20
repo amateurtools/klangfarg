@@ -1,54 +1,60 @@
-0.2.8 changes:
-
-phaser is kind of modeled after a 'stone' type
-
-solo source follows tab switching while editing
-
-resonance level 1 is higher here (maybe too high)
-
-fixed errors and inconsistencies with User Presets
-
-added better search filters for preset section
-
-simpler ADD Source edit page (at the expense of some dropdown menus)
-
-reduced default PCM volume because it was too loud before.
-
-standalone starts fullscreen now rather than as a tiny window you need to maximize.
-
-I'm not leaving old versions in the releases section because they're useless.
-
 <h1 align="center">Klangfärg</h1>
-<p align="center">An additive and PCM synthesizer plugin compatible with Kawai K5000 patches.<br><sub>by AmateurToolsDSP</sub></p>
-<p align="center"><strong>Public ALFA(tm)</strong> &nbsp;&middot;&nbsp; CLAP &middot; Standalone &nbsp;&middot;&nbsp; Linux and macOS &nbsp;&middot;&nbsp; Tested in REAPER &nbsp;&middot;&nbsp; Skeuomorphic LED</p>
+<p align="center">An additive + PCM synthesizer plugin compatible with Kawai K5000 patches.<br><sub>by AmateurToolsDSP</sub></p>
+<p align="center"><strong>Public ALFA(tm)</strong> &nbsp;&middot;&nbsp; CLAP &middot; Standalone &nbsp;&middot;&nbsp; Linux, Windows, macOS &nbsp;&middot;&nbsp; Tested in REAPER</p>
 
----
 
-**Important:** Some of the presets you may find on the internet are very loud. Until I figure out why, put a limiter after Klangfärg. Many of the effects are pro-visional and will require re-vision one by one, which will happen in due time.
 
-The **DEMO** button does not play the K5000 jukebox, but it places the unit on standby and plays the K5000 demo MIDI tracks if placed into your DAW. The beginning of those MIDI files is silent, but contains SysEx that instructs either the K5000 or Klangfärg to play the demos. VST3 apparently does not work with incoming SysEx, though, so use the CLAP plugin to do this. I might discontinue VST3 in future versions for this reason.
 
----
 
-<h2 align="center">Note about Public Alfa™</h2>
+Put a limiter after Klangfärg. Some K5000 presets from the internet come out very loud, and I haven't found out why yet.
 
-<p align="center">I useta own the original synth. I don't now (waiting till I get rich and famous again.) However, one of the most important features of Klangfärg is that it can be used to program the real unit via SysEx. This needs to be tested. It does not flash the OS or anything that could conceivably brick your K5000 or some other synth downwind; it strictly sends SysEx control messages pre-appended with the manufacturer's byte like SoundDiver, MidiQuest, or Ctrlr—though you should back up your banks on your real K5000 if you haven't already if you try to write a bank directly to your hardware over MIDI which is still untested so tread lightly. Ever wonder how it would be if you could create a preset on your hardware K5000 from an audio clip? Now you can, and the Resynthesis feature itself has its own evolutionary trajectory and has begun. There's lots and lots of approaches to resynthesizing stuff even with 64 band additive each with 4 or so envelope points and deserves more research and trials. I'm hoping that Klangfärg, in the right sound designer's hands, can be used to create new presets for a classic synth that had more potential than it was ever fully able to realize due to its complexity and difficulty.</p>
 
-## About
 
-Klangfärg is an emulation that closely matches the behavior of the original Kawai K5000. It was rebuilt from measurements of how the real instrument's operating system and sound engine behave. I used the infamous 'filthy dirty room' technique and spent most of my time creating this slop in a kind of prone position. My computer however was in the other room. It was then tuned by ear and by comparison against recordings of the real synth, so that K5000 patches sound and respond as they do on the hardware. Not transpiled or anything like that because there's no existing dsp out there anyway. There isn't even a reliable way to know things like dB scales, LFO ranges, rates of this and that, actual ranges of parameters even if you know all the parameter bytes. The filters are all a result of trial and error. The effects are stand-ins and the unknowns far outweigh the knowns. Hey, I figured out how to get most of the PCMs by reading the last page of the manual and being like "Hey this part looks like General MIDI, let's put a soundfont player in this so every user can use any soundfont they want which means each user's synth will sound different" but there's still lots of custom PCMs that I have to actually compose without knowing their peak level, RMS or length. You do have a way of creating your own custom waveforms as well. Man, this needs a manual. Um, the 'morf' function is kind of there, I tried, but it's the one thing I don't understand so I haven't dumbed it down for myself with a stupid easy interface yet. Hopefully that's proof that this is being developed by a human and not just slippity slop.
 
-Some patches do not yet sound right, Creaturz among them. I've tried and tried to figure out why but I need a real K5000. If someone in Göteborg lets me borrow one that would be nice -- could it be you? And in Global there's an extensive custom laws page that can be used to adjust a whole lot of the guts of the thing.
+What's new in 0.2.8
 
-## Getting Started
 
-1. Load some presets from the Library.
-2. Find a good General MIDI SoundFont (`.sf2`) for the PCM sources and place it in the `soundfonts/` folder (see [Files](#where-klangfärg-keeps-its-files)). I recommend [GeneralUser GS](https://github.com/mrbumpy409/GeneralUser-GS/blob/main/GeneralUser-GS.sf2).
-3. Play. Patch levels vary from quiet to loud, so keep the volume slider within reach.
+Phaser modelled loosely on a "Stone" type pedal
+Soloing a source follows you when you switch source tabs
+Resonance step 1 is stronger (maybe too strong, tell me)
+User presets fixed; new USER / EXTRACTED filters and a clear button in the preset search
+Simpler ADD source edit page
+Lower default PCM level (it was too loud)
+The standalone opens maximised
 
-## Screenshots
 
-Click a thumbnail to view it at full size.
+Old releases are not kept: only the latest one is useful.
+
+
+What it is
+
+
+An emulation of the Kawai K5000, rebuilt from measurements of how the real instrument's OS and sound engine behave, then tuned by ear against recordings of the real synth. No ROMs, no transpiled code: there was nothing to transpile. Nobody publishes the dB scales, LFO ranges or rates, so the filters came from trial and error, and the effects are stand-ins that will be revised one at a time.
+
+
+PCM sources play from any General MIDI SoundFont you give them, so each user's synth sounds a bit different. The K5000's own custom waves are being recreated by hand, and you can drop in your own (see Files).
+Resynthesis turns an audio clip into an additive source or patch. It's primitive and it's where the most research still goes.
+Programming a real K5000 over SysEx, like SoundDiver or Ctrlr. Untested, because I no longer own one. It never sends firmware. Back up your banks before trying.
+LAWS (under GLOBAL) exposes a lot of the engine's guts for tweaking.
+MORF is there, but it's the part I understand least.
+
+
+Some patches still don't sound right, Creaturz among them. I need a real K5000 to find out why. If you're near Göteborg and could lend one, please get in touch.
+
+
+Getting started
+
+
+Load presets from the LIBRARY.
+Put a General MIDI SoundFont (.sf2) in the soundfonts/ folder (see Files). I recommend GeneralUser GS.
+Play. Patch levels vary a lot, so keep the volume within reach.
+
+
+DEMO doesn't play the K5000 jukebox. It puts the plugin on standby so the K5000 demo MIDI files play it from your DAW. Their silent start holds SysEx that sets up the demo, so use the CLAP version.
+
+
+Screenshots
+
 
 <table>
 <tr>
@@ -73,101 +79,74 @@ Click a thumbnail to view it at full size.
 </tr>
 </table>
 
----
 
-## What's New in 0.2.3
+Files
 
-- Init Patch button
-- Effects Algorithm 1 routing fixed
-- Drag and drop to swap effects
-- Movable on-screen keyboard, with key zones that follow it
-- Redundant effects internals removed
-- Effects tuning
-- Missing PCM waves are highlighted
-- Multi and Single merged under the Patch tab
-- Perform page refinements
-- Fixed an internal clip before the main output
 
-## In Development
 
-**Resynthesis page.** Turn any audio file into a compatible, if primitive, additive source or patch.
 
----
 
-## Where Klangfärg Keeps Its Files
+Linux
+Windows
+macOS
 
-Files are kept in one folder per purpose:
 
-| Purpose  | Location                                      |
-|----------|-----------------------------------------------|
-| Settings | `~/.config/AmateurToolsDSP/Klangfarg/`        |
-| Data     | `~/.local/share/AmateurToolsDSP/Klangfarg/`   |
 
-Inside the data folder:
 
-- **`user/`**: your presets, banks, multis, `favorites.txt`, and everything else you save from the plugin. Resynth patches are saved under `user/presets/resynth/`.
-- **`user/custom wavs/`**: your own PCM waves. Name a file `<wave number> <name>.wav` and it replaces that K5000 PCM wave. Then press **GLOBAL › DISK › RESCAN**.
-- **`user/source presets/`**: source presets saved from the SOURCES page.
-- **`factory/`**: read-only.
-- **`soundfonts/`**: place your `.sf2` files here.
+Settings
+~/.config/AmateurToolsDSP/Klangfarg/
+%APPDATA%\AmateurToolsDSP\Klangfarg\
+~/Library/Application Support/AmateurToolsDSP/Klangfarg/
 
-> If you used an earlier version that kept these files in a `K5000` folder, Klangfärg moves that folder to `Klangfarg` the first time it starts.
 
----
+Data
+~/.local/share/AmateurToolsDSP/Klangfarg/
+%LOCALAPPDATA%\AmateurToolsDSP\Klangfarg\
+same as settings
 
-## What It Sends to Your MIDI Gear
 
-- **As a synth (the normal mode), Klangfärg sends no MIDI at all.**
-- It sends MIDI only in **CONTROLLER MODE**, and only to the MIDI output you route it to in your host. Turning CONTROLLER MODE on asks for confirmation first.
-- **Edits** are sent as Kawai K5000 SysEx parameter changes. They change only the patch being edited on the K5000; nothing is stored in its memory.
-- **SEND PATCH** replaces the patch being edited on the K5000 with the one on the panel. It asks for confirmation first.
-- **Whole-bank send and receive** is not active in this . When it is, sending a bank will replace that bank in the K5000's memory, and it will ask for confirmation and offer to receive a backup first.
-- Every SysEx message carries Kawai's maker ID and the K5000's model ID. Synths from other makers, and other Kawai models, ignore them.
-- Besides SysEx, it sends only ordinary MIDI: notes, wheels, MIDI thru from your host, and bank select plus program change when you pick a patch. On any other synth these can only play notes or switch patches; they cannot change its memory.
-- It never sends firmware or operating system data.
 
----
 
-## Feedback and Bug Reports
+In the data folder:
 
-This project is in public 'ALFA' (sic) because it benefits from outside opinions. Bug reports are very welcome, and so are comparisons with a real K5000. Please include:
 
-- which host and version you use
-- which patch it happens with (attach the `.ka1` if you can)
-- what you expected to hear
+user/: everything you save: presets, banks, multis, favourites. Resynth patches go to user/presets/resynth/. Source presets go to user/source presets/.
+user/custom wavs/: your own PCM waves. A file named <wave number> <name>.wav replaces that K5000 wave. Then press GLOBAL › DISK › RESCAN.
+factory/: read-only.
+soundfonts/: your .sf2 files.
 
-Support and contact links are in the **ABOUT** window inside the plugin, and on the project's Patreon: <https://www.patreon.com/c/amateurtools>. More of my work is at [github.com/amateurtools](https://github.com/amateurtools).
 
-If you own a real K5000 and would like to help improve the emulation, please get in touch.
+An older K5000 folder is renamed to Klangfarg on first start.
 
----
 
-## License
+MIDI it sends
 
-Copyright © 2026 AmateurToolsDSP. All rights reserved.
 
-This public ALFA is provided free of charge for making music, and *as is*, without warranty of any kind. The source code has not been released yet; its license will be announced when it is published. There is no need to clone the repository yet, as the source is still being organized. Until it is released, please do not redistribute the plugin binaries or modify them without permission.
+As a synth it sends no MIDI. It only sends in CONTROLLER MODE, which asks for confirmation first, and only to the output your host routes it to.
+Edits go out as K5000 SysEx parameter changes to the patch being edited. Nothing is written to the K5000's memory.
+SEND PATCH replaces the K5000's edit buffer (after confirmation). Whole-bank send and receive is not active yet. When it is, it will ask first and offer a backup.
+Every SysEx message carries Kawai's maker ID and the K5000's model ID, so other synths ignore it. Otherwise it sends only notes, wheels, MIDI thru, and bank select plus program change. It never sends firmware or OS data.
 
-Klangfärg contains no Kawai ROMs, operating system files or factory data. Presets you load are yours and remain subject to their own authors' terms.
 
-## Third-Party Components
+Feedback
 
-Each license text can be read in the plugin under **ABOUT › VIEW**.
 
-| Component              | License                                        |
-|------------------------|------------------------------------------------|
-| JUCE 8.0.8             | JUCE license (Starter tier)                    |
-| CLAP SDK               | MIT                                            |
-| clap-juce-extensions   | MIT                                            |
-| VST3 SDK               | Steinberg VST3 license                         |
-| [Comic Neue](https://fonts.google.com/specimen/Comic%20Neue) (font) | SIL Open Font License 1.1 |
+Bug reports and comparisons with a real K5000 are very welcome. Please include your host and its version, the patch (attach the .ka1), and what you expected to hear. Contact links are under ABOUT in the plugin and on Patreon. More of my work is at github.com/amateurtools.
 
-## Trademarks
 
-Kawai and K5000 are trademarks of Kawai Musical Instruments Manufacturing Co., Ltd. VST is a trademark of Steinberg Media Technologies GmbH. CLAP is a trademark of its respective owners.
+License
 
-Klangfärg is an independent project by AmateurToolsDSP and is not affiliated with, endorsed by, or sponsored by Kawai or Steinberg. The names are used only to say which instrument the plugin is compatible with.
 
----
+Copyright © 2026 AmateurToolsDSP. All rights reserved. This public ALFA is free for making music, provided as is without warranty. The source isn't released yet: its license will be announced when it is, so there's no need to clone this repository. Please don't redistribute or modify the binaries without permission.
+
+
+Klangfärg contains no Kawai ROMs, operating system files or factory data. Presets you load remain subject to their authors' terms.
+
+
+Third-party components (license texts under ABOUT › VIEW): JUCE 8.0.8 (JUCE license, Starter tier) · CLAP SDK (MIT) · clap-juce-extensions (MIT) · Comic Neue font (SIL OFL 1.1).
+
+
+Kawai and K5000 are trademarks of Kawai Musical Instruments Manufacturing Co., Ltd. CLAP is a trademark of its respective owners. Klangfärg is an independent project, not affiliated with or endorsed by Kawai. The names only say which instrument it is compatible with.
+
 
 <p align="center"><sub>Made in Sweden.</sub></p>
