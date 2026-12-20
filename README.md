@@ -16,6 +16,8 @@ reduced default PCM volume because it was too loud before.
 
 standalone starts fullscreen now rather than as a tiny window you need to maximize.
 
+I'm not leaving old versions in the releases section because they're useless.
+
 <h1 align="center">Klangfärg</h1>
 <p align="center">An additive and PCM synthesizer plugin compatible with Kawai K5000 patches.<br><sub>by AmateurToolsDSP</sub></p>
 <p align="center"><strong>Public ALFA(tm)</strong> &nbsp;&middot;&nbsp; CLAP &middot; Standalone &nbsp;&middot;&nbsp; Linux and macOS &nbsp;&middot;&nbsp; Tested in REAPER &nbsp;&middot;&nbsp; Skeuomorphic LED</p>
