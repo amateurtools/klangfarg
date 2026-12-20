@@ -1,22 +1,20 @@
-updates imminent in 0.2.8
+0.2.8 changes:
 
-fix user preset issues
+phaser is kind of modeled after a 'stone' type
 
-simpler additive edit page
+solo source follows tab switching while editing
 
-source solo follows which source you're editing
+resonance level 1 is higher here (maybe too high)
 
-more
+fixed errors and inconsistencies with User Presets
 
-0.2.7:
+added better search filters for preset section
 
-User bank saving bugfix
+simpler ADD Source edit page (at the expense of some dropdown menus)
 
-better phaser and chorus (wip)
+reduced default PCM volume because it was too loud before.
 
-no more vst3: doesn't do sysex
-
-au added for osx for use with Logic. does au play well with sysex? i don't know. use CLAP. 
+standalone starts fullscreen now rather than as a tiny window you need to maximize.
 
 <h1 align="center">Klangfärg</h1>
 <p align="center">An additive and PCM synthesizer plugin compatible with Kawai K5000 patches.<br><sub>by AmateurToolsDSP</sub></p>
