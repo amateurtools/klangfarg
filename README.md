@@ -53,18 +53,23 @@ Click a thumbnail to view it at full size.
 <table>
 <tr>
 <td align="center"><a href="main.jpg"><img src="main.jpg" width="300" alt="Main"></a><br>Main</td>
-<td align="center"><a href="patch.jpg"><img src="patch.jpg" width="300" alt="Patch"></a><br>Patch</td>
-<td align="center"><a href="add_edit.jpg"><img src="add_edit.jpg" width="300" alt="Additive editor"></a><br>Additive editor</td>
-</tr>
-<tr>
-<td align="center"><a href="formant_edit.jpg"><img src="formant_edit.jpg" width="300" alt="Formant editor"></a><br>Formant editor</td>
 <td align="center"><a href="library.jpg"><img src="library.jpg" width="300" alt="Library"></a><br>Library</td>
-<td align="center"><a href="resynth.jpg"><img src="resynth.jpg" width="300" alt="Resynth"></a><br>Resynth</td>
+<td align="center"><a href="patch.jpg"><img src="patch.jpg" width="300" alt="Patch"></a><br>Patch</td>
 </tr>
 <tr>
-<td align="center"><a href="arp.jpg"><img src="arp.jpg" width="300" alt="Arpeggiator"></a><br>Arpeggiator</td>
+<td align="center"><a href="source.jpg"><img src="source.jpg" width="300" alt="Source"></a><br>Source</td>
+<td align="center"><a href="add_edit.jpg"><img src="add_edit.jpg" width="300" alt="Additive editor"></a><br>Additive editor</td>
+<td align="center"><a href="formant_edit.jpg"><img src="formant_edit.jpg" width="300" alt="Formant editor"></a><br>Formant editor</td>
+</tr>
+<tr>
 <td align="center"><a href="effects.jpg"><img src="effects.jpg" width="300" alt="Effects"></a><br>Effects</td>
+<td align="center"><a href="arp.jpg"><img src="arp.jpg" width="300" alt="Arpeggiator"></a><br>Arpeggiator</td>
 <td align="center"><a href="global.jpg"><img src="global.jpg" width="300" alt="Global"></a><br>Global</td>
+</tr>
+<tr>
+<td align="center"><a href="info.jpg"><img src="info.jpg" width="300" alt="Info"></a><br>Info</td>
+<td align="center"><a href="laws.jpg"><img src="laws.jpg" width="300" alt="Laws"></a><br>Laws</td>
+<td align="center"><a href="resynth.jpg"><img src="resynth.jpg" width="300" alt="Resynth"></a><br>Resynth</td>
 </tr>
 </table>
 
