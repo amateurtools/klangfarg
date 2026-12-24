@@ -14,7 +14,7 @@ You may want to put a limiter after Klangfärg. Some K5000 presets from the inte
 What's new in 0.3.0
 
 
-major: Fixed Glide for proper legato behavior
+major: Fixed Glide for proper legato behavior, 
 Arp page improvements
 
 
