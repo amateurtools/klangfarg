@@ -4,12 +4,16 @@
 
 You may want to put a limiter after Klangfärg. Some K5000 presets from the internet come out very loud, and I haven't found out why yet.
 
+
 What's new in 0.3.0
 
 major: Fixed Glide for proper legato behavior, 
+
 Arp page improvements
 
+
 Roadmap: when I create the custom WAVs then I guess it will be around version 1.0 -- should I do it? Sure.
+
 
 Old ALFA releases are not kept: only the latest one is useful.
 
@@ -17,7 +21,7 @@ Old ALFA releases are not kept: only the latest one is useful.
 What it is
 
 
-An emulation of the Kawai K5000, rebuilt from measurements of how the real instrument's OS and sound engine behave, then tuned by ear against recordings of the real synth. No ROMs, no transpiled code: there was nothing to transpile. Nobody publishes the dB scales, LFO ranges or rates, so the filters came from trial and error, and the effects are stand-ins that will be revised one at a time.
+An emulation of the Kawai K5000, rebuilt from measurements of how the real instrument's OS and sound engine behave, then tuned by ear against recordings of the real synth. No ROMs, no transpiled code: there was nothing to transpile. Nobody publishes the dB scales, LFO ranges or rates, so the filters came from trial and error, and the effects are stand-ins that will be revised one at a time. If you are with Kawai I want to hear from you.
 
 
 PCM sources play from any General MIDI SoundFont you give them, so each user's synth sounds a bit different. The K5000's own custom waves are being recreated by hand, and you can drop in your own (see Files).
