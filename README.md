@@ -34,7 +34,7 @@ LAWS (under GLOBAL) exposes a lot of the engine's guts for tweaking.
 MORF is there, but it's the part I understand least.
 
 
-Some patches still don't sound right, Creaturz among them. I need a real K5000 to find out why. If you're near Göteborg and could lend one, please get in touch.
+Some patches still don't sound right, Creaturz among them. I need a real K5000 to find out why. Working on it.
 
 
 Getting started
