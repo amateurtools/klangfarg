@@ -6,21 +6,16 @@
 
 
 
-Put a limiter after Klangfärg. Some K5000 presets from the internet come out very loud, and I haven't found out why yet.
+You may want to put a limiter after Klangfärg. Some K5000 presets from the internet come out very loud, and I haven't found out why yet.
 
 
 
 
-What's new in 0.2.8
+What's new in 0.3.0
 
 
-Phaser modelled loosely on a "Stone" type pedal
-Soloing a source follows you when you switch source tabs
-Resonance step 1 is stronger (maybe too strong, tell me)
-User presets fixed; new USER / EXTRACTED filters and a clear button in the preset search
-Simpler ADD source edit page
-Lower default PCM level (it was too loud)
-The standalone opens maximised
+major: Fixed Glide for proper legato behavior
+Arp page improvements
 
 
 Old releases are not kept: only the latest one is useful.
