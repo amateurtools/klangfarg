@@ -1,6 +1,7 @@
-<h1 align="center">Klangfärg - Unadertised and Un-hyped ALFA</h1>
+<h1 align="center">Klangfärg </h1>
 <p align="center">An additive + PCM synthesizer plugin compatible with Kawai K5000 patches.<br><sub>by AmateurToolsDSP</sub></p>
 <p align="center"><strong>Public ALFA(tm)</strong> &nbsp;&middot;&nbsp; CLAP &middot; Standalone &nbsp;&middot;&nbsp; Linux, Windows, macOS &nbsp;&middot;&nbsp; Tested in REAPER</p>
+<p align="center">Unadvertised and Un-hyped since October 2026</p>
 
 You may want to put a limiter after Klangfärg. Some K5000 presets from the internet come out very loud, and I haven't found out why yet.
 
