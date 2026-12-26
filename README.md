@@ -14,6 +14,7 @@ Arp page improvements
 
 
 Roadmap: when I create the custom WAVs then I guess it will be around version 1.0 -- should I do it? Sure.
+Additive edit page needs some more thinking. features are there, just ... needs more thinking.
 
 
 Old ALFA releases are not kept: only the latest one is useful.
