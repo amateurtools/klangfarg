@@ -1,3 +1,9 @@
+<p align="center">
+<img src="screens/intro.jpg" width="49%" alt="The Klangfärg intro game">
+<img src="screens/main.jpg" width="48%" alt="The main page of Klangfärg">
+</p>
+
+
 <pre>
   ░▒▓█ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ █▓▒░
 
@@ -100,7 +106,7 @@ If a plugin is a folder, copy the whole folder.
 
   A PART IS SILENT?
     Most sampled sounds need a General MIDI SoundFont, such as the
-    free https://github.com/mrbumpy409/GeneralUser-GS. Load it in GLOBAL &gt; PCM samples &gt; LOAD.
+    free <a href="https://github.com/mrbumpy409/GeneralUser-GS">GeneralUser GS</a>. Load it in GLOBAL &gt; PCM samples &gt; LOAD.
 </pre>
 
 
@@ -198,8 +204,8 @@ Klangfärg is not open source. This page is for downloads, news and bug reports.
   Provided as is, without warranty of any kind. You use it at your own risk,
   and the author is not liable for any damage or data loss.
 
-  Contains/needs no Kawai ROMs, operating system files or factory data. Sounds you
-  load stay under their own authors' terms.
+  Contains/needs no Kawai ROMs, operating system files or factory data.
+  Sounds you load stay under their own authors' terms.
 
   Kawai and K5000 are trademarks of Kawai Musical Instruments Manufacturing
   Co., Ltd. VST is a trademark of Steinberg Media Technologies GmbH. CLAP is
