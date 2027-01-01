@@ -100,7 +100,7 @@ If a plugin is a folder, copy the whole folder.
 
   A PART IS SILENT?
     Most sampled sounds need a General MIDI SoundFont, such as the
-    free GeneralUser GS. Load it in GLOBAL &gt; PCM samples &gt; LOAD.
+    free https://github.com/mrbumpy409/GeneralUser-GS. Load it in GLOBAL &gt; PCM samples &gt; LOAD.
 </pre>
 
 
