@@ -41,7 +41,7 @@ A music toy for your computer. It makes lots of funny sounds!
 <pre>
   [1]  Open it. The first time, there is a game!
   [2]  Click the piano keys.
-  [3]  Click the big arrows. New sound!
+  [3]  Click the big arrows. New sound! (oh, if you make presets)
   [4]  Turn a knob. It sounds different!
   [5]  Click ARP and hold a key. It plays by itself!
 </pre>
