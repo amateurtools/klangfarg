@@ -198,7 +198,7 @@ Klangfärg is not open source. This page is for downloads, news and bug reports.
   Provided as is, without warranty of any kind. You use it at your own risk,
   and the author is not liable for any damage or data loss.
 
-  Contains no Kawai ROMs, operating system files or factory data. Sounds you
+  Contains/needs no Kawai ROMs, operating system files or factory data. Sounds you
   load stay under their own authors' terms.
 
   Kawai and K5000 are trademarks of Kawai Musical Instruments Manufacturing
