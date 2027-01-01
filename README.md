@@ -1,3 +1,4 @@
+<pre>
   ░▒▓█ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ █▓▒░
 
                                                       ██ ██
@@ -11,7 +12,7 @@
            ▁▂▃▄▅▆▇█▇▆▅▄▃▂▁  AmateurToolsDSP presents  ▁▂▃▄▅▆▇█▇▆▅▄▃▂▁
 
   ░▒▓█ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ █▓▒░
-
+</pre>
 
 
 <p align="center">
@@ -19,6 +20,7 @@
 </p>
 
 
+<pre>
   RELEASE ......: Klangfärg 0.4.0
   TYPE .........: Synthesizer, plus an effects plugin (Klangfärg FX)
   PLAYS ........: Kawai K5000 patches, and a few sounds of its own
@@ -27,7 +29,7 @@
   STATUS .......: Early public ALFA(tm). Things will break.
   SOURCE .......: Not included
   FUEL .........: Cookies
-
+</pre>
 
 
 ░▒▓█ PLAY █▓▒░
@@ -36,12 +38,13 @@
 A music toy for your computer. It makes lots of funny sounds!
 
 
+<pre>
   [1]  Open it. The first time, there is a game!
   [2]  Click the piano keys.
   [3]  Click the big arrows. New sound!
   [4]  Turn a knob. It sounds different!
   [5]  Click ARP and hold a key. It plays by itself!
-
+</pre>
 
 
 You can also play with these letters:
@@ -60,6 +63,7 @@ Do you like it? Ask a grown-up to give JG a cookie: Patreon
 Run the Standalone, or copy a plugin to its folder and rescan in your DAW.
 
 
+<pre>
   LINUX
     CLAP ......: ~/.clap
     VST3 ......: ~/.vst3
@@ -75,7 +79,7 @@ Run the Standalone, or copy a plugin to its folder and rescan in your DAW.
     CLAP ......: C:\Program Files\Common Files\CLAP
     VST3 ......: C:\Program Files\Common Files\VST3
     LV2 .......: C:\Program Files\Common Files\LV2
-
+</pre>
 
 
 
@@ -89,20 +93,22 @@ If a plugin is a folder, copy the whole folder.
 ░▒▓█ MORE SOUNDS █▓▒░
 
 
+<pre>
   K5000 SOUNDS
     Open LIBRARY and load your own .ka1, .kaa, .kba, .kca or SysEx
     files. None are included.
 
   A PART IS SILENT?
     Most sampled sounds need a General MIDI SoundFont, such as the
-    free GeneralUser GS. Load it in GLOBAL > PCM samples > LOAD.
-
+    free GeneralUser GS. Load it in GLOBAL &gt; PCM samples &gt; LOAD.
+</pre>
 
 
 <details>
 <summary><samp>[ + ] Where your files live</samp></summary>
 
 
+<pre>
   LINUX
     Sounds ....: ~/.local/share/AmateurToolsDSP/Klangfarg
     Settings ..: ~/.config/AmateurToolsDSP/Klangfarg
@@ -113,7 +119,7 @@ If a plugin is a folder, copy the whole folder.
   WINDOWS
     Sounds ....: %LOCALAPPDATA%\AmateurToolsDSP\Klangfarg
     Settings ..: %APPDATA%\AmateurToolsDSP\Klangfarg
-
+</pre>
 
 
 </details>
@@ -130,6 +136,7 @@ Back up all its banks first. Controlling one has not been tested on real hardwar
 
 
 
+<pre>
   CONTROLLER MODE ...: sends your edits to it
   SEND PATCH ........: replaces the patch being edited on it
   FIRMWARE ..........: never sent
@@ -137,7 +144,7 @@ Back up all its banks first. Controlling one has not been tested on real hardwar
                        (VST3 and LV2 often do not work for this)
 
   Own one and want to help? Please get in touch.
-
+</pre>
 
 
 ░▒▓█ BUGS █▓▒░
@@ -146,10 +153,11 @@ Back up all its banks first. Controlling one has not been tested on real hardwar
 Tell me in Issues:
 
 
+<pre>
   [x]  your DAW and its version
   [x]  the patch (attach the .ka1 if you can)
   [x]  what you expected to hear
-
+</pre>
 
 
 More contact links are in the ABOUT window.
@@ -167,6 +175,7 @@ Klangfärg is not open source. This page is for downloads, news and bug reports.
 <samp>░▒▓</samp> The MusicBox sound was modelled on Music Box Samples by UbikPhonik (CC BY 4.0).
 
 
+<pre>
   JUCE ...................: JUCE Starter license
   CLAP SDK ...............: MIT
   clap-juce-extensions ...: MIT
@@ -174,13 +183,14 @@ Klangfärg is not open source. This page is for downloads, news and bug reports.
   LV2 ....................: ISC
   Comic Neue .............: OFL 1.1
 
-  Full texts: ABOUT > VIEW
-
+  Full texts: ABOUT &gt; VIEW
+</pre>
 
 
 ░▒▓█ SMALL PRINT █▓▒░
 
 
+<pre>
   Copyright © 2026 AmateurToolsDSP. All rights reserved. You may use it to
   make music. Please do not share or change the plugin files without
   permission. The source code is not released.
@@ -195,9 +205,11 @@ Klangfärg is not open source. This page is for downloads, news and bug reports.
   Co., Ltd. VST is a trademark of Steinberg Media Technologies GmbH. CLAP is
   a trademark of its respective owners. Klangfärg is independent: not
   affiliated with, endorsed by or sponsored by Kawai or Steinberg.
+</pre>
 
 
-
+<pre>
   ░▒▓█ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ █▓▒░
                 Made in Sweden. Turn it up. Share your cookies.
   ░▒▓█ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ █▓▒░
+</pre>
