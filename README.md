@@ -20,7 +20,7 @@ You can also play with these letters: A S D F G H J K
 All done? Have fun!
 
 
-Do you like it? Ask a grown-up to give JG a cookie: Patreon
+Do you like it? Ask a grown-up to give Amateurtools a cookie: Patreon
 
 
 
