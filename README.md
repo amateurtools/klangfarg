@@ -49,7 +49,7 @@ A music toy for your computer. It makes lots of funny sounds!
 You can also play with these letters:
 <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> <kbd>G</kbd> <kbd>H</kbd> <kbd>J</kbd> <kbd>K</kbd>
 
-Do you like it? Ask a grown-up to give JG a cookie: [Patreon](https://www.patreon.com/c/amateurtools)
+Do you like it? Ask a grown-up to give AmateurTools a cookie: [Patreon](https://www.patreon.com/c/amateurtools)
 
 <p align="center"><samp>── from here on, grown-ups only ──</samp></p>
 
