@@ -3,7 +3,6 @@
 <img src="screens/main.jpg" width="48%" alt="The main page of Klangfärg">
 </p>
 
-
 <pre>
   ░▒▓█ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ █▓▒░
 
@@ -20,11 +19,9 @@
   ░▒▓█ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ █▓▒░
 </pre>
 
-
 <p align="center">
 <samp>[ <a href="../../releases">DOWNLOAD</a> ] ── [ <a href="../../issues">BUGS</a> ] ── [ <a href="https://www.patreon.com/c/amateurtools">COOKIES</a> ]</samp>
 </p>
-
 
 <pre>
   RELEASE ......: Klangfärg 0.4.0
@@ -37,12 +34,9 @@
   FUEL .........: Cookies
 </pre>
 
-
-░▒▓█ PLAY █▓▒░
-
+## ░▒▓█ PLAY █▓▒░
 
 A music toy for your computer. It makes lots of funny sounds!
-
 
 <pre>
   [1]  Open it. The first time, there is a game!
@@ -52,22 +46,16 @@ A music toy for your computer. It makes lots of funny sounds!
   [5]  Click ARP and hold a key. It plays by itself!
 </pre>
 
-
 You can also play with these letters:
-A S D F G H J K
+<kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> <kbd>G</kbd> <kbd>H</kbd> <kbd>J</kbd> <kbd>K</kbd>
 
-
-Do you like it? Ask a grown-up to give JG a cookie: Patreon
-
+Do you like it? Ask a grown-up to give JG a cookie: [Patreon](https://www.patreon.com/c/amateurtools)
 
 <p align="center"><samp>── from here on, grown-ups only ──</samp></p>
 
-
-░▒▓█ INSTALL █▓▒░
-
+## ░▒▓█ INSTALL █▓▒░
 
 Run the Standalone, or copy a plugin to its folder and rescan in your DAW.
-
 
 <pre>
   LINUX
@@ -87,17 +75,10 @@ Run the Standalone, or copy a plugin to its folder and rescan in your DAW.
     LV2 .......: C:\Program Files\Common Files\LV2
 </pre>
 
+> [!TIP]
+> If a plugin is a folder, copy the whole folder.
 
-
-
-[!TIP]
-If a plugin is a folder, copy the whole folder.
-
-
-
-
-░▒▓█ MORE SOUNDS █▓▒░
-
+## ░▒▓█ MORE SOUNDS █▓▒░
 
 <pre>
   K5000 SOUNDS
@@ -109,10 +90,8 @@ If a plugin is a folder, copy the whole folder.
     free <a href="https://github.com/mrbumpy409/GeneralUser-GS">GeneralUser GS</a>. Load it in GLOBAL &gt; PCM samples &gt; LOAD.
 </pre>
 
-
 <details>
 <summary><samp>[ + ] Where your files live</samp></summary>
-
 
 <pre>
   LINUX
@@ -127,20 +106,12 @@ If a plugin is a folder, copy the whole folder.
     Settings ..: %APPDATA%\AmateurToolsDSP\Klangfarg
 </pre>
 
-
 </details>
 
+## ░▒▓█ GOT A REAL K5000? █▓▒░
 
-░▒▓█ GOT A REAL K5000? █▓▒░
-
-
-
-
-[!WARNING]
-Back up all its banks first. Controlling one has not been tested on real hardware yet.
-
-
-
+> [!WARNING]
+> **Back up all its banks first.** Controlling one has not been tested on real hardware yet.
 
 <pre>
   CONTROLLER MODE ...: sends your edits to it
@@ -152,12 +123,9 @@ Back up all its banks first. Controlling one has not been tested on real hardwar
   Own one and want to help? Please get in touch.
 </pre>
 
+## ░▒▓█ BUGS █▓▒░
 
-░▒▓█ BUGS █▓▒░
-
-
-Tell me in Issues:
-
+Tell me in [Issues](../../issues):
 
 <pre>
   [x]  your DAW and its version
@@ -165,21 +133,15 @@ Tell me in Issues:
   [x]  what you expected to hear
 </pre>
 
-
 More contact links are in the ABOUT window.
 
+## ░▒▓█ LOOKING FOR THE CODE? █▓▒░
 
-░▒▓█ LOOKING FOR THE CODE? █▓▒░
+Klangfärg is not open source. This page is for downloads, news and bug reports. Get the plugin under [Releases](../../releases).
 
+## ░▒▓█ THANKS █▓▒░
 
-Klangfärg is not open source. This page is for downloads, news and bug reports. Get the plugin under Releases.
-
-
-░▒▓█ THANKS █▓▒░
-
-
-<samp>░▒▓</samp> The MusicBox sound was modelled on Music Box Samples by UbikPhonik (CC BY 4.0).
-
+<samp>░▒▓</samp> The MusicBox sound was modelled on [Music Box Samples](https://freesound.org/people/UbikPhonik/packs/11206/) by UbikPhonik ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
 <pre>
   JUCE ...................: JUCE Starter license
@@ -193,8 +155,7 @@ Klangfärg is not open source. This page is for downloads, news and bug reports.
 </pre>
 
 
-░▒▓█ SMALL PRINT █▓▒░
-
+## ░▒▓█ SMALL PRINT █▓▒░
 
 <pre>
   Copyright © 2026 AmateurToolsDSP. All rights reserved. You may use it to
@@ -212,7 +173,6 @@ Klangfärg is not open source. This page is for downloads, news and bug reports.
   a trademark of its respective owners. Klangfärg is independent: not
   affiliated with, endorsed by or sponsored by Kawai or Steinberg.
 </pre>
-
 
 <pre>
   ░▒▓█ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ █▓▒░
